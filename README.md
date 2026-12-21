@@ -1,8 +1,9 @@
 ## Playgroup Compendium (WORK IN PROGRESS)
-Playgroup Compendium is a passion project I started with the goal of reducing how much I spend on my Magic: The Gathering hobby.
+⚠️ PROJECT NOT USABLE YET
 
-It is a Discord bot that allows playgroup members to interact with a shared database of their card collections directly through their Discord server.
-The project is still a work in progress, and features are being developed incrementally.
+Playgroup Compendium is a passion project born out of a desire to make my Magic: The Gathering hobby more student-budget friendly and fun.
+
+It is a Discord bot that allows playgroup members to interact with a shared database of their card collections. Players can retrieve the full database for deck building and feed their newly created decklists to the bot. The bot then greedily finds the fewest number of players whose collections contain all the cards needed, reserves the corresponding card entries from those players, and generates a pickup list (or a "please bring these to the next play session" list).
 
 ## Current Features
 - Import individual card collections from ManaBox CSV into the shared database.
@@ -11,7 +12,7 @@ The project is still a work in progress, and features are being developed increm
 ## Features in Development
 - Users will be able to upload a decklist exported from Moxfield as a text file. A greedy algorithm will then determine which combination of playgroup members can provide all the required cards while minimising the number of people the user needs to collect cards from.
 - Cards will be marked as reserved and owers be notified.
-- Monthly data visualization report of the database, think of creature type distribution graphs, collection growth ect
+- Monthly data visualization report of the database, think of creature type distribution graphs, collection growth ect.
 
 ## Project structure
 
