@@ -3,7 +3,7 @@
 
 Playgroup Compendium is a passion project born out of a desire/necessity to make my Magic: The Gathering hobby more student-budget friendly and fun.
 
-It is a Discord bot that allows playgroup members to interact with a shared database of their card collections. Players can retrieve the full database for deck building and feed their newly created deck lists to the bot. With a greedy algorithm, the bot then finds the smallest combination players whose collections contain all the cards needed to complete the deck list. It reserves the corresponding card entries from those players and generates a pickup list (or a "please bring these to the next play session" list).
+It is a Discord bot that allows playgroup members to interact with a shared database of their card collections. Players can retrieve the full database for deck building and feed their newly created deck lists to the bot. With a greedy algorithm, the bot then finds the smallest combination of players whose collections contain all the cards needed to complete the deck list. It reserves the corresponding card entries from those players and generates a pickup list (or a "please bring these to the next play session" list).
 
 ## Current Features
 - Import individual card collections from ManaBox CSV into the shared database.
