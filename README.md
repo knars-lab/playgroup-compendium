@@ -2,9 +2,6 @@
 Playgroup Compendium is a passion project I started with the goal of reducing how much I spend on my Magic: The Gathering hobby.
 
 It is a Discord bot that allows playgroup members to interact with a shared database of their card collections directly through their Discord server.
-
-The long-term goal is to make it possible to build decks directly from this shared database. Players will be able to reserve the cards they need, after which the system will generate a collection list showing which playgroup members can provide the cards.
-
 The project is still a work in progress, and features are being developed incrementally.
 
 ## Current Features
