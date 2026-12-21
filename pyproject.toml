@@ -7,7 +7,11 @@ authors = [
     { name = "Wouter Driessen", email = "wouter.driessen@wur.nl" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "discord-py>=2.7.1",
+    "pandas>=3.1.0",
+    "python-dotenv>=1.2.4",
+]
 
 [project.scripts]
 playgroup-compendium = "playgroup_compendium:main"
