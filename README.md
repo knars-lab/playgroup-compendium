@@ -1,7 +1,7 @@
 ## Playgroup Compendium (WORK IN PROGRESS)
 ⚠️ PROJECT NOT USABLE YET
 
-Playgroup Compendium is a passion project born out of a desire to make my Magic: The Gathering hobby more student-budget friendly and fun.
+Playgroup Compendium is a passion project born out of a desire/necessity to make my Magic: The Gathering hobby more student-budget friendly and fun.
 
 It is a Discord bot that allows playgroup members to interact with a shared database of their card collections. Players can retrieve the full database for deck building and feed their newly created decklists to the bot. The bot then greedily finds the fewest number of players whose collections contain all the cards needed, reserves the corresponding card entries from those players, and generates a pickup list (or a "please bring these to the next play session" list).
 
